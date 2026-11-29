@@ -9,8 +9,8 @@
   <p>✦ AGE : 16+</p>
   <p>✧ PATREON : https://www.patreon.com/cw/butter_cream_</p>
   <p>✦ KO-FI : https://ko-fi.com/buttercream6</p>
-  <p>✧ DISCORD USER : phrog_gay.lover_78304</p>
-  <p>✦ TWITTER : https://x.com/PHROG_GAYLOVER</p>
+  <p>✧ TWITTER : https://x.com/PHROG_GAYLOVER</p>
+  <p>✦ DISCORD USER : phrog_gay.lover_78304</p>
   <p>COMMISSION OPEN!!! PLEASE COMMISSION ME!!!</p>
 </section>
 <section>
